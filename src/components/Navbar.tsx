@@ -1,3 +1,4 @@
+import OrganizationServices from "./OrganizationServices";
 import React, { useState } from 'react';
 import { UserProfile } from '../types';
 import { initialProfiles } from '../data/mockData';
@@ -175,6 +176,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentProfile = {}, onSwitchPro
           </div>
         </div>
       )}
-    </header>
+    <OrganizationServices business={"پلتفرم آموزش اسکیت برای کودکان، نوجوانان"} />
+</header>
   );
 };
