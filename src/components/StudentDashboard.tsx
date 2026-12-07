@@ -196,42 +196,7 @@ export const StudentDashboard: React.FC<StudentDashboardProps> = ({ onOpenCatalo
   );
 };
 
-export const ParentDashboard: React.FC = () => {
-  const parent = initialProfiles[1]; // Sara
-  const report = initialProgressReport;
-
-  return (
-    <div className="py-8 bg-[#F1F5F9] min-h-screen">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        
-        {/* Parent Header */}
-        <div className="bg-[#1E3A8A] text-white rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
-          <div className="absolute right-0 top-0 w-64 h-64 bg-[#0EA5E9]/20 rounded-full blur-3xl pointer-events-none"></div>
-
-          <div className="flex items-center gap-5">
-            <img
-              src={parent.avatar}
-              alt={parent.name}
-              className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl object-cover border-4 border-[#0EA5E9]/50 shadow-lg"
-            />
-            <div className="space-y-1.5">
-              <div className="flex items-center gap-2">
-                <span className="bg-[#0EA5E9] text-white px-3 py-0.5 rounded-full text-xs font-bold">
-                  داشبورد نظارت والدین | سارا (مادر آریا)
-                </span>
-              </div>
-              <h1 className="text-2xl sm:text-3xl font-extrabold">مدیریت ایمنی و پیشرفت تحصیلی آریا</h1>
-              <p className="text-xs sm:text-sm text-[#F1F5F9]/80">
-                خیال راحت از ایمنی فرزند در پیست ناژوان اصفهان با گزارش‌های هفتگی و تایید مربیان.
-              </p>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-3 bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/20">
-            <div className="text-center px-4">
-              <span className="block text-2xl font-extrabold text-[#0EA5E9]">نقره‌ای</span>
-              <span className="text-xs text-[#F1F5F9]/80">پلن اشتراک خانواده</span>
-            </div>
+// ParentDashboard is exported from ./ParentDashboard.tsx
           </div>
         </div>
 
