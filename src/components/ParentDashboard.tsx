@@ -9,12 +9,7 @@ interface ParentDashboardProps {
   onBackToStudent: () => void;
 }
 
-export const ParentDashboard: React.FC<ParentDashboardProps> = ({ progressReport, studentProfile, onOpenPricing }) => {
-  report,
-  parentProfile,
-  onOpenPricing,
-  onBackToStudent
-}) => {
+export const ParentDashboard: React.FC<ParentDashboardProps> = ({ report = {}, parentProfile = {}, onOpenPricing, onBackToStudent }) => {
   return (
     <div className="max-w-7xl mx-auto px-4 py-8 space-y-8 animate-fadeIn">
       {/* Header Banner for Sara */}
@@ -22,7 +17,7 @@ export const ParentDashboard: React.FC<ParentDashboardProps> = ({ progressReport
         <div className="absolute -left-10 -bottom-10 w-64 h-64 bg-white/10 rounded-full blur-2xl pointer-events-none" />
         <div className="flex items-center gap-5 relative z-10">
           <img
-            src={parentProfile.avatar}
+            src="/__l5e/assets-v1/39a51904-644f-4f9c-ac36-a30b8805e1e0/prototype-fitness.jpg"
             alt={parentProfile.name}
             className="w-20 h-20 md:w-24 md:h-24 rounded-2xl object-cover border-4 border-white/30 shadow-lg"
           />
@@ -161,7 +156,7 @@ export const ParentDashboard: React.FC<ParentDashboardProps> = ({ progressReport
           <div className="space-y-4">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-center gap-3">
               <img
-                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150"
+                src="/__l5e/assets-v1/39a51904-644f-4f9c-ac36-a30b8805e1e0/prototype-fitness.jpg"
                 alt="مربی"
                 className="w-12 h-12 rounded-xl object-cover"
               />

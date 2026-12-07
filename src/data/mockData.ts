@@ -5,7 +5,7 @@ export const initialProfiles: UserProfile[] = [
     id: 'arya-01',
     name: 'آریا (هنرجو)',
     role: 'student',
-    avatar: 'https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=150',
+    avatar: '/__l5e/assets-v1/39a51904-644f-4f9c-ac36-a30b8805e1e0/prototype-fitness.jpg',
     points: 500,
     streakDays: 7,
     completedLessons: ['l-1', 'l-2'],
@@ -16,7 +16,7 @@ export const initialProfiles: UserProfile[] = [
     id: 'sara-01',
     name: 'سارا (مادر آریا)',
     role: 'parent',
-    avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150',
+    avatar: '/__l5e/assets-v1/39a51904-644f-4f9c-ac36-a30b8805e1e0/prototype-fitness.jpg',
     points: 1200,
     streakDays: 14,
     completedLessons: ['l-1', 'l-2', 'l-3'],
@@ -196,12 +196,17 @@ export const initialProgressReport: ProgressReport = {
   safetyStatus: 'ایمنی عالی - استفاده ۱۰۰٪ از تجهیزات حفاظتی'
 };
 
+export const coursesList = initialCourses;
+export const lessonsList = initialLessons;
+export const quizQuestionsList = quizQuestions;
+export const progressReportData = initialProgressReport;
+
 export const subscriptionPlans: SubscriptionPlan[] = [
   {
     id: 'bronze',
     name: 'پلن برنزی (پایه)',
     price: 150000,
-    priceLabel: '۱۵۰,۰۰0 تومان / ماهانه',
+    priceLabel: '۱۵۰,۰۰۰ تومان / ماهانه',
     features: [
       'دسترسی به دوره‌های مبتدی تعادل',
       'آزمون تعیین سطح هوشمند',
@@ -213,11 +218,11 @@ export const subscriptionPlans: SubscriptionPlan[] = [
     id: 'silver',
     name: 'پلن نقره‌ای (پیشنهادی خانواده)',
     price: 350000,
-    priceLabel: '۳۵۰,۰۰0 تومان / ماهانه',
+    priceLabel: '۳۵۰,۰۰۰ تومان / ماهانه',
     popular: true,
     features: [
       'دسترسی کامل به تمام دوره‌ها و ویدیوها',
-      'داش اختصاصی والدین و گزارش پیشرفت',
+      'داشبورد اختصاصی والدین و گزارش پیشرفت',
       'گیم‌پیکیج و امتیازات نامحدود آریا',
       'مشاوره رایگان مربی در پارک ناژوان',
       'تضمین بازگشت وجه تا ۷ روز'
@@ -227,7 +232,7 @@ export const subscriptionPlans: SubscriptionPlan[] = [
     id: 'gold',
     name: 'پلن طلایی (ویژه قهرمانان)',
     price: 700000,
-    priceLabel: '۷۰۰,۰۰0 تومان / ماهانه',
+    priceLabel: '۷۰۰,۰۰۰ تومان / ماهانه',
     features: [
       'همه امکانات پلن نقره‌ای',
       'مربی خصوصی آنلاین (ماهانه ۲ جلسه)',
