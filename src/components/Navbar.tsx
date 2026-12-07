@@ -36,9 +36,9 @@ export const Navbar: React.FC<NavbarProps> = ({ currentProfile = {}, onSwitchPro
           {/* Desktop Navigation Links */}
           <nav className="hidden md:flex items-center gap-1 bg-[#1E3A8A]/90 p-1.5 rounded-full border border-white/10">
             <button
-              onClick={() => setActiveTab?.('landing')}
+              onClick={() => setActiveTab?.('home')}
               className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
-                activeTab === 'landing' ? 'bg-[#0EA5E9] text-white shadow' : 'text-[#F1F5F9] hover:bg-white/10'
+                activeTab === 'home' ? 'bg-[#0EA5E9] text-white shadow' : 'text-[#F1F5F9] hover:bg-white/10'
               }`}
             >
               صفحه فرود
@@ -60,9 +60,9 @@ export const Navbar: React.FC<NavbarProps> = ({ currentProfile = {}, onSwitchPro
               تعیین سطح هوشمند
             </button>
             <button
-              onClick={() => setActiveTab?.(currentProfile.role === 'student' ? 'student-dash' : 'parent-dash')}
+              onClick={() => setActiveTab?.(currentProfile.role === 'student' ? 'dashboard' : 'parent')}
               className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
-                activeTab.includes('dash') ? 'bg-[#0EA5E9] text-white shadow' : 'text-[#F1F5F9] hover:bg-white/10'
+                activeTab === 'dashboard' || activeTab === 'parent' ? 'bg-[#0EA5E9] text-white shadow' : 'text-[#F1F5F9] hover:bg-white/10'
               }`}
             >
               {currentProfile.role === 'student' ? 'داشبورد آریا (هنرجو)' : 'داشبورد سارا (والدین)'}

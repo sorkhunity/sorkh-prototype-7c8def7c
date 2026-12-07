@@ -15,7 +15,7 @@ import { db } from './lib/db'; // global db mock if needed
 export function App() {
   const [profiles, setProfiles] = useState<UserProfile[]>(initialProfiles);
   const [activeProfileId, setActiveProfileId] = useState<string>('arya-12');
-  const [activeTab, setActiveTab] = useState<'home' | 'catalog' | 'dashboard' | 'parent'>('home');
+  const [activeTab, setActiveTab] = useState<'home' | 'catalog' | 'dashboard' | 'parent' | 'quiz'>('home');
   const [currentPersona, setCurrentPersona] = useState<'arya' | 'sara'>('arya');
   
   const [selectedCourseId, setSelectedCourseId] = useState<string | null>(null);
@@ -140,6 +140,14 @@ export function App() {
                 onOpenPricing={() => setIsPricingOpen(true)}
                 onSelectPersona={handleSelectPersona}
                 currentPersona={currentPersona}
+              />
+            )}
+
+            {activeTab === 'quiz' && (
+              <LevelQuiz
+                questions={quizQuestionsList}
+                onCompleteQuiz={handleCompleteQuiz}
+                onClose={() => setActiveTab('home')}
               />
             )}
 
