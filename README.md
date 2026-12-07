@@ -1,2 +1,8 @@
-# sorkh-prototype-7c8def7c
-پلتفرم آموزش اسکیت برای کودکان، نوجوانان — built with Sorkh.app
+# پلتفرم آموزش اسکیت برای کودکان، نوجوانان
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```
